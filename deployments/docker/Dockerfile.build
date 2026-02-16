@@ -1,7 +1,7 @@
 # BIG SKIES Framework - Centralized Build Dockerfile
 # This builds all Go binaries and plugins in a single stage for efficient Docker builds
 
-FROM golang:1.25-alpine AS go-builder
+FROM golang:1.26-alpine AS go-builder
 
 # Install build dependencies
 RUN apk add --no-cache git make
